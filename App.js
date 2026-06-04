@@ -319,7 +319,10 @@ import LoginScreen from "./pages/LoginScreen";
 import HomeScreen from "./pages/HomeScreen";
 import HistoryScreen from "./pages/HistoryScreen";
 import DetailScreen from "./pages/DetailScreen";
+<<<<<<< HEAD
 import AboutScreen from "./pages/AboutScreen";
+=======
+>>>>>>> 3edb57bad2e80e4c9255ac07145f1cb8ac5b52f2
 
 const Tab = createBottomTabNavigator();
 const Stack = createNativeStackNavigator();
@@ -367,6 +370,7 @@ function AppTabs() {
         options={{
           tabBarLabel: "Riwayat",
           tabBarIcon: ({ color }) => (
+<<<<<<< HEAD
             <MaterialIcons name="profil" size={24} color={color} />
           ),
         }}
@@ -378,6 +382,9 @@ function AppTabs() {
           tabBarLabel: "Profil",
           tabBarIcon: ({ color }) => (
             <MaterialIcons name="person" size={24} color={color} />
+=======
+            <MaterialIcons name="history" size={24} color={color} />
+>>>>>>> 3edb57bad2e80e4c9255ac07145f1cb8ac5b52f2
           ),
         }}
       />
@@ -406,9 +413,13 @@ function MainApp() {
 
   return (
     <NavigationContainer>
+<<<<<<< HEAD
       {userData ?
         <AppTabs />
       : <AuthStack />}
+=======
+      {userData ? <AppTabs /> : <AuthStack />}
+>>>>>>> 3edb57bad2e80e4c9255ac07145f1cb8ac5b52f2
     </NavigationContainer>
   );
 }

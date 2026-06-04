@@ -32,4 +32,8 @@ export const AuthProvider = ({ children }) => {
       {children}
     </AuthContext.Provider>
   );
+<<<<<<< HEAD
 };
+=======
+};
+>>>>>>> 3edb57bad2e80e4c9255ac07145f1cb8ac5b52f2

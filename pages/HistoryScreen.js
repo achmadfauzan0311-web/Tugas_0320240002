@@ -33,6 +33,10 @@ export default function HistoryScreen({ navigation }) {
     setIsLoading(true);
 
     try {
+<<<<<<< HEAD
+=======
+
+>>>>>>> 3edb57bad2e80e4c9255ac07145f1cb8ac5b52f2
       // Memanggil API Spring Boot
       const response = await fetch(
         `${BASE_URL}/history/${userData.mhsNim}?page=${targetPage}&size=10`,
